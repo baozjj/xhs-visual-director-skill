@@ -34,6 +34,7 @@
 - `docs/final_image_generation_workflow.md`：先生成视觉确认图、再批量生成最终图片的交付流程。
 - `templates/`：可复用输出模板。
 - `examples/`：可复用案例，新增案例必须具体、完整、可模仿。
+- `hiking-3d-models-account/`：徒步轨迹 3D 打印模型售卖账号的运营资料；含账号定位、视觉规范、`docs/product_spec.md` 产品结构、`content-plans/` 按日期归档的图文策划方案。新增运营账号时可参照此目录结构另建同级账号文件夹。
 
 ## 输出底线
 
